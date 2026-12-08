@@ -8,19 +8,83 @@
 <section class="section" id="hiring"><div class="head"><div><div class="eyebrow">PLAYER RECRUITMENT</div><h2>We’re building our squad</h2><p>Apply to be considered for the TELUGU GAMING FF team roster.</p></div><span class="pill">TEAM HIRING</span></div><div class="grid"><div class="card"><div class="ico">♟</div><b>4 Main Players</b><p>Four player profiles are required for every squad application.</p></div><div class="card"><div class="ico">＋</div><b>1 Substitute (Optional)</b><p>Add a fifth player only if your team has a substitute.</p></div><div class="card"><div class="ico">🏆</div><b>Prove Your Experience</b><p>Share tournament history and achievement screenshots for review.</p></div></div><div class="actions"><a class="btn" href="#register">APPLY FOR TEAM SELECTION →</a></div></section>
 <section class="section" id="tournaments"><div class="head"><div><div class="eyebrow">COMPETE WITH THE COMMUNITY</div><h2>UPCOMING TOURNAMENTS</h2><p>A separate hub for tournament announcements, rules and registration.</p></div><span class="pill">FEATURED SECTION</span></div><div class="grid"><article class="card tournament"><span class="tag">COMING SOON</span><h3>Community Squad Cup</h3><p>Format: Squad · Schedule and slots to be announced.</p><span class="muted">Registration: Not opened yet</span></article><article class="card tournament"><span class="tag">COMING SOON</span><h3>Telugu Gaming Showdown</h3><p>Format: Squad · Rules and prize details pending.</p><span class="muted">Registration: Not opened yet</span></article><article class="card"><div class="ico">📢</div><b>Tournament Updates</b><p>Dates, entry rules, prize pool and registration links will be published here when confirmed.</p></article></div><div class="notice" style="margin-top:15px">These are placeholder tournament cards for the design preview. No dates, prize amounts or live tournament registrations have been confirmed yet.</div></section>
 <section class="section" id="register"><div class="head"><div><div class="eyebrow">TEAM HIRING APPLICATION</div><h2>Squad application form</h2><p>Submit your team details for recruitment review. This form is separate from tournament registration.</p></div><span class="status">4 REQUIRED + 1 OPTIONAL</span></div>
-<form class="panel" id="teamForm"><div class="formgrid"><div class="field"><label>TEAM NAME *</label><input name="team" required></div><div class="field"><label>CAPTAIN NAME *</label><input name="captain" required></div><div class="field"><label>CAPTAIN WHATSAPP *</label><input name="whatsapp" type="tel" required placeholder="+91..."></div><div class="field"><label>ALTERNATE NUMBER (OPTIONAL)</label><input name="alternate" type="tel"></div></div><div id="players"></div><div class="formgrid"><div class="field"><label>TOURNAMENTS PLAYED *</label><input name="played" type="number" min="0" required></div><div class="field"><label>YEARS OF EXPERIENCE *</label><input name="years" type="number" min="0" step=".5" required></div><div class="field full"><label>ACHIEVEMENTS / NOTES</label><textarea name="achievements" rows="3"></textarea></div><div class="field full"><label>UPLOAD PROOF SCREENSHOTS / CERTIFICATES</label><input name="proofs" type="file" accept="image/*,.pdf" multiple><span class="muted">Multiple files accepted in the form preview.</span></div></div><div class="panel" style="margin-top:17px;background:#1d1016"><b>Final interest confirmation</b><p class="muted">Is your squad 100% interested in joining the TELUGU GAMING FF team if selected?</p><label><input type="radio" name="interest" value="yes" required style="width:auto"> YES — 100% interested</label><br><br><label><input type="radio" name="interest" value="no" style="width:auto"> NO — not ready</label></div><div class="actions"><button class="btn" type="submit">SUBMIT TEAM APPLICATION</button><button class="btn secondary" type="reset">CLEAR</button></div><div id="result" class="muted" role="status" style="margin-top:13px"></div></form></section>
+<form class="panel" id="teamForm"><div class="formgrid"><div class="field"><label>TEAM NAME *</label><input name="team" required></div><div class="field"><label>CAPTAIN NAME *</label><input name="captain" required></div><div class="field"><label>CAPTAIN FREE FIRE UID *</label><input name="uid" required inputmode="numeric" placeholder="Captain UID"></div><div class="field"><label>CAPTAIN WHATSAPP *</label><input name="whatsapp" type="tel" required placeholder="+91..."></div><div class="field"><label>ALTERNATE NUMBER (OPTIONAL)</label><input name="alternate" type="tel"></div></div><div id="players"></div><div class="formgrid"><div class="field"><label>TOURNAMENTS PLAYED *</label><input name="played" type="number" min="0" required></div><div class="field"><label>YEARS OF EXPERIENCE *</label><input name="years" type="number" min="0" step=".5" required></div><div class="field full"><label>ACHIEVEMENTS / NOTES</label><textarea name="achievements" rows="3"></textarea></div><div class="field full"><label>UPLOAD PROOF SCREENSHOTS / CERTIFICATES</label><input name="proofs" type="file" accept="image/*,.pdf" multiple><span class="muted">File selection is shown here; uploading files needs a Supabase Storage bucket setup.</span></div></div><div class="panel" style="margin-top:17px;background:#1d1016"><b>Final interest confirmation</b><p class="muted">Is your squad 100% interested in joining the TELUGU GAMING FF team if selected?</p><label><input type="radio" name="interest" value="yes" required style="width:auto"> YES — 100% interested</label><br><br><label><input type="radio" name="interest" value="no" style="width:auto"> NO — not ready</label></div><div class="actions"><button class="btn" type="submit">SUBMIT TEAM APPLICATION</button><button class="btn secondary" type="reset">CLEAR</button></div><div id="result" class="muted" role="status" style="margin-top:13px"></div></form></section>
 <section class="section" id="admin"><div class="head"><div><div class="eyebrow">MANAGEMENT</div><h2>Admin notifications & inbox</h2><p>Owner-first access with selected staff admins.</p></div></div><div class="panel"><p><b>Notification channels planned:</b> website admin inbox, email and WhatsApp.</p><p class="muted">Owner (Super Admin) can view all applications and messages. You can add 2–3 selected admins and choose whether they can see all messages or only assigned items. Email and WhatsApp delivery require verified addresses/numbers and provider setup. This preview does not send messages or store applications online.</p><div class="notice">Production build still needs a secure backend, database, private file storage, admin authentication, role permissions and notification integrations. Tournament listings will have their own admin-managed publishing flow.</div></div></section>
 </main><footer><div class="wrap">© 2026 TELUGU GAMING FF · Official esports community</div></footer>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
-const SUPABASE_URL = "నీ_PROJECT_URL";
-const SUPABASE_PUBLISHABLE_KEY = "నీ_PUBLISHABLE_KEY";
+// Replace these two placeholders with your Supabase Project URL and Publishable key.
+// Never put a Supabase Secret / service_role key in browser code.
+const SUPABASE_URL = "YOUR_PROJECT_URL";
+const SUPABASE_PUBLISHABLE_KEY = "YOUR_PUBLISHABLE_KEY";
 
-const supabaseClient = window.supabase.createClient(
-  SUPABASE_URL,
-  SUPABASE_PUBLISHABLE_KEY
-);
-const players=document.getElementById('players');for(let i=1;i<=4;i++)players.insertAdjacentHTML('beforeend',`<div class="player"><h3>MAIN PLAYER ${i} — REQUIRED</h3><div class="formgrid"><div class="field"><label>PLAYER NAME *</label><input name="p${i}name" required></div><div class="field"><label>IN-GAME NAME *</label><input name="p${i}ign" required></div><div class="field full"><label>FREE FIRE UID *</label><input name="p${i}uid" required inputmode="numeric"></div></div></div>`);
-players.insertAdjacentHTML('beforeend',`<div class="player"><h3>PLAYER 5 — OPTIONAL SUBSTITUTE</h3><div class="formgrid"><div class="field"><label>PLAYER NAME</label><input name="p5name"></div><div class="field"><label>IN-GAME NAME</label><input name="p5ign"></div><div class="field full"><label>FREE FIRE UID</label><input name="p5uid" inputmode="numeric"></div></div></div>`);
-document.getElementById('teamForm').addEventListener('submit',e=>{e.preventDefault();const f=e.currentTarget;if(!f.reportValidity())return;const choice=new FormData(f).get('interest');document.getElementById('result').textContent=choice==='yes'?'Application form validated in this preview. Online submission, admin inbox and notifications will work after the secure backend is connected.':'Please return when your squad is fully interested; a YES confirmation is required to submit.';});
+const supabaseClient = window.supabase.createClient(SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY);
+
+// Build the four required player cards and one optional substitute.
+const players = document.getElementById('players');
+for (let i = 1; i <= 4; i++) {
+  players.insertAdjacentHTML('beforeend', `<div class="player"><h3>MAIN PLAYER ${i} — REQUIRED</h3><div class="formgrid"><div class="field"><label>PLAYER NAME *</label><input name="p${i}name" required></div><div class="field"><label>IN-GAME NAME *</label><input name="p${i}ign" required></div><div class="field full"><label>FREE FIRE UID *</label><input name="p${i}uid" required inputmode="numeric"></div></div></div>`);
+}
+players.insertAdjacentHTML('beforeend', `<div class="player"><h3>PLAYER 5 — OPTIONAL SUBSTITUTE</h3><div class="formgrid"><div class="field"><label>PLAYER NAME</label><input name="p5name"></div><div class="field"><label>IN-GAME NAME</label><input name="p5ign"></div><div class="field full"><label>FREE FIRE UID</label><input name="p5uid" inputmode="numeric"></div></div></div>`);
+
+const teamForm = document.getElementById('teamForm');
+const resultBox = document.getElementById('result');
+const submitButton = teamForm.querySelector('button[type="submit"]');
+
+teamForm.addEventListener('submit', async (event) => {
+  event.preventDefault();
+  if (!teamForm.reportValidity()) return;
+
+  if (SUPABASE_URL === 'YOUR_PROJECT_URL' || SUPABASE_PUBLISHABLE_KEY === 'YOUR_PUBLISHABLE_KEY') {
+    resultBox.textContent = 'Setup needed: add your Supabase Project URL and Publishable key in the code first.';
+    return;
+  }
+
+  const formData = new FormData(teamForm);
+  const interest = formData.get('interest');
+  if (interest !== 'yes') {
+    resultBox.textContent = 'Your squad must confirm YES before submitting this application.';
+    return;
+  }
+
+  const application = {
+    team: String(formData.get('team') || '').trim(),
+    captain: String(formData.get('captain') || '').trim(),
+    uid: String(formData.get('uid') || '').trim(),
+    whatsapp: String(formData.get('whatsapp') || '').trim(),
+    alternate: String(formData.get('alternate') || '').trim() || null,
+    played: Number(formData.get('played')),
+    years: Number(formData.get('years')),
+    achievements: String(formData.get('achievements') || '').trim() || null,
+    interest: String(interest),
+    proof_file_paths: []
+  };
+
+  // Player 1–4 are required; player 5 is optional. Empty substitute fields are stored as null.
+  for (let i = 1; i <= 5; i++) {
+    application[`p${i}name`] = String(formData.get(`p${i}name`) || '').trim() || null;
+    application[`p${i}ign`] = String(formData.get(`p${i}ign`) || '').trim() || null;
+    application[`p${i}uid`] = String(formData.get(`p${i}uid`) || '').trim() || null;
+  }
+
+  submitButton.disabled = true;
+  submitButton.textContent = 'SUBMITTING…';
+  resultBox.textContent = 'Submitting your team application…';
+
+  try {
+    const { error } = await supabaseClient
+      .from('team_applications')
+      .insert([application]);
+
+    if (error) throw error;
+    resultBox.textContent = 'Success! Your team application has been submitted.';
+    teamForm.reset();
+  } catch (error) {
+    console.error('Supabase submission error:', error);
+    resultBox.textContent = `Submission failed: ${error.message || 'Please try again.'}`;
+  } finally {
+    submitButton.disabled = false;
+    submitButton.textContent = 'SUBMIT TEAM APPLICATION';
+  }
+});
 </script></body></html>
